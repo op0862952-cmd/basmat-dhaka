@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بصمة ذكاء — المعرض الرقمي للممارسات التدريسية الذكية</title>
+  <meta name="description" content="منصة بصمة ذكاء — المعرض الرقمي للممارسات التدريسية الذكية | مدرسة آمنة بنت الأرقم للطفولة المبكرة | مبادرة المعلمة بدرية صالح السناني" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:title" content="بصمة ذكاء — المعرض الرقمي للممارسات التدريسية الذكية" />
+  <meta property="og:description" content="نتعلم • نطبق • نشارك • نستدام — مدرسة آمنة بنت الأرقم للطفولة المبكرة" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="36" height="36">
+            <rect width="48" height="48" rx="12" fill="#0f1f3d"/>
+            <path d="M24 10c-6 0-10 4-10 9 0 3 1.5 5 3 6.5V31a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-5.5c1.5-1.5 3-3.5 3-6.5 0-5-4-9-10-9z" fill="none" stroke="#14b8a6" stroke-width="2.5"/>
+            <circle cx="24" cy="19" r="3" fill="#a855f7"/>
+            <path d="M24 22v6M20 26h8" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div>
+          <strong class="brand-name">بصمة ذكاء</strong>
+          <small class="brand-sub">المعرض الرقمي للممارسات التدريسية الذكية</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-link">الرئيسية</a>
+        <a href="#walls" class="nav-link">الجداريات</a>
+        <button class="nav-link btn-link" data-modal="modal-submit" type="button">شاركي بصمتك</button>
+        <button class="nav-link btn-link" data-modal="modal-cert" type="button">شهادتي</button>
+        <button class="nav-link btn-link" data-modal="modal-qr" type="button">باركود المنصة</button>
+        <button class="nav-link admin-pill" data-modal="modal-admin" type="button">⚙️ الإدارة</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="home">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="slogan-badge">نتعلم • نطبق • نشارك • نستدام</div>
+          <h1 class="hero-title">منصة <span>بصمة ذكاء</span></h1>
+          <p class="hero-subtitle">المعرض الرقمي للممارسات التدريسية الذكية</p>
+          <p class="hero-tagline">«من المعرفة الفردية إلى المعرفة المشتركة»</p>
+          <p class="hero-desc">
+            منصة تعليمية تفاعلية مستدامة تُعنى بجمع وتوثيق وعرض التجارب والممارسات المهنية للمعلمات في توظيف الذكاء الاصطناعي والتقنيات الرقمية في التعليم، وإتاحتها للجميع كمرجع معرفي متجدد.
+          </p>
+
+          <div class="hero-ctas">
+            <button class="btn btn-primary" data-modal="modal-submit" type="button">✨ شاركي بصمتك</button>
+            <a href="#explore" class="btn btn-teal">🔍 استكشفي التجارب</a>
+            <button class="btn btn-gold" data-modal="modal-cert" type="button">🎓 شهادتي</button>
+            <button class="btn btn-ghost" data-modal="modal-about" type="button">🎯 أهداف المبادرة</button>
+          </div>
+        </div>
+
+        <aside class="hero-school-card">
+          <img src="assets/school-logo.jpg" alt="شعار مدرسة آمنة بنت الأرقم للطفولة المبكرة" class="school-logo" />
+          <h2 id="uiSchoolName">مدرسة آمنة بنت الأرقم للطفولة المبكرة</h2>
+          <div class="leadership-list">
+            <div class="lead-item">
+              <span>مديرة المدرسة</span>
+              <strong id="uiPrincipalName">نوال المالكي</strong>
+            </div>
+            <div class="lead-item">
+              <span>صاحبة المبادرة</span>
+              <strong id="uiOwnerName">بدرية صالح السناني</strong>
+            </div>
+          </div>
+          <div class="semester-pill" id="uiSemester">الفصل الدراسي الأول · ١٤٤٨ هـ</div>
+        </aside>
+      </div>
+
+      <!-- 5 Real Counters -->
+      <div class="stats-strip" aria-label="إحصائيات المنصة">
+        <div class="stat-box">
+          <span class="stat-ico">👩‍🏫</span>
+          <strong id="stTeachers">0</strong>
+          <small>المعلمات المشاركات</small>
+        </div>
+        <div class="stat-box">
+          <span class="stat-ico">📚</span>
+          <strong id="stExperiments">0</strong>
+          <small>التجارب المنشورة</small>
+        </div>
+        <div class="stat-box">
+          <span class="stat-ico">🛠️</span>
+          <strong id="stFreeTools">0</strong>
+          <small>الأدوات المجانية</small>
+        </div>
+        <div class="stat-box">
+          <span class="stat-ico">🎓</span>
+          <strong id="stCerts">0</strong>
+          <small>الشهادات المعتمدة</small>
+        </div>
+        <div class="stat-box">
+          <span class="stat-ico">👁️</span>
+          <strong id="stVisits">0</strong>
+          <small>عدد الزيارات</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Knowledge Walls -->
+    <section id="walls" class="section">
+      <div class="section-head">
+        <div>
+          <h2>الجداريات المعرفية</h2>
+          <p>تُصنّف التجارب المعتمدة تلقائياً في أربع جداريات منظمة لسهولة الوصول والتطبيق</p>
+        </div>
+      </div>
+      <div id="wallsGrid" class="walls-grid"></div>
+    </section>
+
+    <!-- Featured Experiments -->
+    <section id="featuredSection" class="section hidden">
+      <div class="section-head">
+        <div>
+          <h2>🌟 التجارب المتميزة</h2>
+          <p>نماذج مختارة من الإدارة لتميز أثرها المعرفي والتطبيقي</p>
+        </div>
+      </div>
+      <div id="featuredGrid" class="cards-grid"></div>
+    </section>
+
+    <!-- Search, Filter & Explore Experiments -->
+    <section id="explore" class="section">
+      <div class="section-head">
+        <div>
+          <h2>استكشفي التجارب والأدوات</h2>
+          <p>ابحثي باسم التجربة، الأداة، المعلمة، التخصص، أو نوع الاشتراك</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input id="searchInput" type="search" placeholder="🔍 ابحثي عن تجربة، أداة، معلمة، أو تخصص..." />
+        <select id="filterWall">
+          <option value="all">كل الجداريات</option>
+        </select>
+        <select id="filterSub">
+          <option value="all">كل الاشتراكات</option>
+          <option value="مجاني">مجاني فقط</option>
+          <option value="مجاني بحدود">مجاني بحدود</option>
+          <option value="مدفوع">مدفوع</option>
+        </select>
+        <select id="filterType">
+          <option value="all">كل الأنواع</option>
+          <option value="ذكاء اصطناعي">ذكاء اصطناعي</option>
+          <option value="أداة رقمية">أداة رقمية</option>
+        </select>
+        <select id="sortBy">
+          <option value="newest">الأحدث نشراً</option>
+          <option value="views">الأكثر مشاهدة</option>
+        </select>
+      </div>
+
+      <div id="experimentsGrid" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <strong>منصة بصمة ذكاء</strong> — المعرض الرقمي للممارسات التدريسية الذكية
+        <p class="footer-sub">مدرسة آمنة بنت الأرقم للطفولة المبكرة · مبادرة المعلمة بدرية صالح السناني · إشراف المديرة نوال المالكي</p>
+      </div>
+      <div class="footer-links">
+        <button class="btn-text" data-modal="modal-about" type="button">أهداف المنصة</button>
+        <button class="btn-text" data-modal="modal-cert" type="button">ضوابط الشهادة</button>
+        <button class="btn-text" data-modal="modal-admin" type="button">لوحة الإدارة</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Modal: About & Objectives -->
+  <div id="modal-about" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3>🎯 عن منصة «بصمة ذكاء» وأهدافها</h3>
+        <button class="close-x" data-close-modal type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="lead-p">
+          منصة إلكترونية تعليمية تفاعلية ومستدامة، تُعنى بجمع وتوثيق وعرض التجارب والممارسات المهنية للمعلمات في توظيف الذكاء الاصطناعي والتقنيات الرقمية، وتحويلها إلى مرجع معرفي مشترك متاح للجميع دون اشتراط تسجيل دخول أو رسوم.
+        </p>
+        <h4 class="sub-h">أهداف المشروع:</h4>
+        <ul class="obj-list">
+          <li>تعزيز توظيف الذكاء الاصطناعي في العملية التعليمية.</li>
+          <li>توثيق الممارسات التدريسية المتميزة للمعلمات وحفظ الحقوق الفكرية.</li>
+          <li>قياس الناتج المعرفي والتطبيقي للمعلمات.</li>
+          <li>نشر التجارب الناجحة والتعريف بالأدوات المجانية المستدامة.</li>
+          <li>اختصار الوقت والجهد في إعداد الدروس وتنفيذها وتقويمها.</li>
+          <li>تحفيز المعلمات وتقدير إنجازاتهن وإصدار شهادات معتمدة.</li>
+          <li>تسهيل إعداد التقارير الإحصائية والختامية للإدارة.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Unified Submission Form (شاركي بصمتك) -->
+  <div id="modal-submit" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-xl">
+      <div class="modal-head">
+        <h3>✨ نموذج «شاركي بصمتك»</h3>
+        <button class="close-x" data-close-modal type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="submissionsClosedBanner" class="alert-warn hidden">
+          استقبال المشاركات مغلق حالياً من قبل الإدارة، بينما يبقى المعرض مفتوحاً للاطلاع والاستفادة.
+        </div>
+        <form id="submitForm" class="form-grid">
+          <div class="form-section-title">أولاً: بيانات المعلمة والتجربة</div>
+          <div class="field">
+            <label for="fTeacherName">1. اسم المعلمة *</label>
+            <input id="fTeacherName" type="text" required placeholder="الاسم الثلاثي" maxlength="60" />
+          </div>
+          <div class="field">
+            <label for="fSpecialty">2. التخصص *</label>
+            <input id="fSpecialty" type="text" required placeholder="مثال: رياض أطفال / لغة عربية" maxlength="60" />
+          </div>
+          <div class="field">
+            <label for="fGradeStage">3. المرحلة الدراسية *</label>
+            <input id="fGradeStage" type="text" required value="الطفولة المبكرة" maxlength="40" />
+          </div>
+          <div class="field">
+            <label for="fTitle">4. عنوان التجربة *</label>
+            <input id="fTitle" type="text" required placeholder="عنوان واضح ومختصر للتجربة" maxlength="120" />
+          </div>
+          <div class="field">
+            <label for="fWall">5. الجدارية المناسبة *</label>
+            <select id="fWall" required></select>
+          </div>
+          <div class="field">
+            <label for="fToolName">6. اسم الأداة المستخدمة *</label>
+            <input id="fToolName" type="text" required placeholder="مثال: ChatGPT / Canva / Gamma" maxlength="60" />
+          </div>
+          <div class="field">
+            <label for="fToolType">7. نوع الأداة *</label>
+            <select id="fToolType">
+              <option value="ذكاء اصطناعي">ذكاء اصطناعي</option>
+              <option value="أداة رقمية">أداة رقمية</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fSubscription">نوع الاشتراك *</label>
+            <select id="fSubscription">
+              <option value="مجاني">مجاني</option>
+              <option value="مجاني بحدود">مجاني بحدود</option>
+              <option value="مدفوع">مدفوع</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="fToolUrl">8. رابط الأداة (إن وجد)</label>
+            <input id="fToolUrl" type="url" placeholder="https://..." />
+          </div>
+          <div class="field full">
+            <label for="fGoal">9. وصف التجربة وهدفها *</label>
+            <textarea id="fGoal" rows="2" required placeholder="ما المشكلة أو الحاجة التعليمية التي عالجتها التجربة؟"></textarea>
+          </div>
+          <div class="field full">
+            <label for="fSteps">10. خطوات التطبيق *</label>
+            <textarea id="fSteps" rows="3" required placeholder="اشرحي خطوات التطبيق بوضوح لتتمكن زميلاتكِ من إعادة تطبيقها..."></textarea>
+          </div>
+          <div class="field full">
+            <label for="fPrompt">11. الأمر النصي المستخدم (Prompt) إن وجد</label>
+            <textarea id="fPrompt" rows="2" placeholder="اكتبي الأمر النصي الذي استخدمتِه ليتمكن الزوار من نسخه..."></textarea>
+          </div>
+          <div class="field">
+            <label for="fEvidenceUrl">12. رابط شاهد التطبيق (عرض / فيديو / نشاط)</label>
+            <input id="fEvidenceUrl" type="url" placeholder="https://..." />
+          </div>
+          <div class="field">
+            <label for="fFile">أو رفع شاهد (صورة أو PDF — حد أقصى 2MB)</label>
+            <input id="fFile" type="file" accept="image/*,.pdf" />
+          </div>
+          <div class="field full">
+            <label for="fRecommendations">توصيات صاحبة التجربة</label>
+            <input id="fRecommendations" type="text" placeholder="نصيحة مختصرة للمعلمات عند تطبيق التجربة" />
+          </div>
+
+          <div class="form-section-title">ثانياً: قياس الناتج المعرفي والتطبيقي</div>
+          <div class="field full">
+            <label for="fOutcome">13. ملخص الناتج المعرفي والمهني المتحقق *</label>
+            <textarea id="fOutcome" rows="2" required placeholder="النتيجة النهائية التي تحققت في درسكِ أو عملكِ..."></textarea>
+          </div>
+          <div class="field">
+            <label for="cNewKnowledge">ما المعرفة أو المهارة الجديدة التي اكتسبتِها؟</label>
+            <input id="cNewKnowledge" type="text" placeholder="إجابة مختصرة..." />
+          </div>
+          <div class="field">
+            <label for="cApplication">كيف وظفتِ هذه المعرفة في عملكِ التعليمي؟</label>
+            <input id="cApplication" type="text" placeholder="إجابة مختصرة..." />
+          </div>
+          <div class="field">
+            <label for="cQualityCheck">كيف تحققتِ من دقة وجودة الناتج؟</label>
+            <input id="cQualityCheck" type="text" placeholder="مراجعة علمية / تجربة قبلية..." />
+          </div>
+          <div class="field">
+            <label for="cImpactType">نوع الأثر</label>
+            <select id="cImpactType">
+              <option value="ملاحظ فعلياً">أثر تم ملاحظته فعلياً</option>
+              <option value="متوقع">أثر متوقع مستقبلاً</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cImpact">ما الأثر المتحقق أو المتوقع من التطبيق؟</label>
+            <input id="cImpact" type="text" placeholder="تفاعل الطالبات، توفير الوقت..." />
+          </div>
+          <div class="field">
+            <label for="cReuse">كيف يمكن إعادة استخدام التجربة أو تطويرها مستقبلاً؟</label>
+            <input id="cReuse" type="text" placeholder="تعميمها على بقية الوحدات..." />
+          </div>
+
+          <div class="field full consent-box">
+            <label class="check-row">
+              <input id="fConsentPrivacy" type="checkbox" required />
+              <span>14. أقر بصحة المحتوى، وخلوّه من بيانات الطالبات الشخصية أو الصور المحمية، وأتحمل مسؤولية مراعاة الخصوصية والحقوق الفكرية. *</span>
+            </label>
+            <label class="check-row">
+              <input id="fConsentName" type="checkbox" checked />
+              <span>أوافق على نشر اسمي بجانب التجربة بعد اعتمادها من الإدارة.</span>
+            </label>
+          </div>
+
+          <div class="form-actions full">
+            <button id="saveDraftBtn" class="btn btn-ghost" type="button">💾 حفظ كمسودة</button>
+            <button id="submitExpBtn" class="btn btn-primary" type="submit">🚀 إرسال للمراجعة والاعتماد</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Experiment Detail -->
+  <div id="modal-detail" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3 id="detTitle">تفاصيل التجربة</h3>
+        <button class="close-x" data-close-modal type="button">✕</button>
+      </div>
+      <div id="detBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal: My Certificate (شهادتي) -->
+  <div id="modal-cert" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3>🎓 شهادتي — متابعة الاستحقاق وإصدار الشهادة</h3>
+        <button class="close-x" data-close-modal type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="lead-p">
+          تُستحق شهادة الإنجاز عند اعتماد مشاركة تطبيقية واحدة على الأقل في كل جدارية من المجالات الأساسية الثلاثة (الإعداد الذكي، التدريس الذكي، التقويم الذكي).
+        </p>
+        <div class="cert-search-row">
+          <input id="certTeacherInput" type="text" placeholder="أدخلي اسمكِ كما ورد في المشاركات..." />
+          <button id="checkCertBtn" class="btn btn-primary" type="button">تحقّق من الاستحقاق</button>
+        </div>
+        <div id="certResult"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Platform QR Code -->
+  <div id="modal-qr" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>📱 باركود ورابط المنصة</h3>
+        <button class="close-x" data-close-modal type="button">✕</button>
+      </div>
+      <div class="modal-body center-box">
+        <p>امسحي الرمز للدخول المباشر إلى منصة <strong>«بصمة ذكاء»</strong></p>
+        <img id="platformQrImg" alt="باركود المنصة" class="qr-img" />
+        <div class="copy-url-row">
+          <input id="platformUrlInput" type="text" readonly />
+          <button id="copyPlatformUrl" class="btn btn-teal" type="button">نسخ الرابط</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Admin Dashboard -->
+  <div id="modal-admin" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-xl">
+      <div class="modal-head">
+        <h3>⚙️ لوحة تحكم الإدارة</h3>
+        <button class="close-x" data-close-modal type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="adminLoginBox" class="admin-login-box">
+          <p>لوحة محمية خاصة بإدارة المدرسة وصاحبة المبادرة</p>
+          <input id="adminPinInput" type="password" inputmode="numeric" placeholder="أدخلي رمز الإدارة" />
+          <button id="adminLoginBtn" class="btn btn-primary" type="button">دخول لوحة التحكم</button>
+        </div>
+
+        <div id="adminWorkspace" class="hidden">
+          <div class="admin-tabs">
+            <button class="tab-btn active" data-atab="tab-review" type="button">📋 مراجعة المشاركات</button>
+            <button class="tab-btn" data-atab="tab-certs" type="button">🎓 اعتماد الشهادات</button>
+            <button class="tab-btn" data-atab="tab-stats" type="button">📊 مؤشرات الأثر والتقارير</button>
+            <button class="tab-btn" data-atab="tab-settings" type="button">🛠️ الإعدادات والاستدامة</button>
+          </div>
+
+          <div id="tab-review" class="atab-pane"></div>
+          <div id="tab-certs" class="atab-pane hidden"></div>
+          <div id="tab-stats" class="atab-pane hidden"></div>
+          <div id="tab-settings" class="atab-pane hidden"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

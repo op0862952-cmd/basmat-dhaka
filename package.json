@@ -1,0 +1,10 @@
+{
+  "name": "basmat-dhaka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "منصة بصمة ذكاء — المعرض الرقمي للممارسات التدريسية الذكية | مدرسة آمنة بنت الأرقم",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}
