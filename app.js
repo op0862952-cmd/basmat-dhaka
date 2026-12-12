@@ -150,16 +150,24 @@
     filterWall.value = prevFilter;
   }
 
+  const WALL_IMAGES = {
+    "smart-prep": "assets/wall-prep.jpg",
+    "smart-teach": "assets/wall-teach.jpg",
+    "smart-assess": "assets/wall-assess.jpg",
+    "digital-treasures": "assets/wall-treasures.jpg",
+  };
+
   function renderWallsGrid() {
     const grid = $("#wallsGrid");
     grid.innerHTML = appState.config.walls
       .map((w) => {
         const count = appState.experiments.filter((e) => e.wall === w.id).length;
         const activeCls = activeWallFilter === w.id ? "active" : "";
+        const imgPath = WALL_IMAGES[w.id];
         return `
           <button class="wall-card ${activeCls}" data-wall-pick="${esc(w.id)}" type="button">
-            <div class="wall-ico">${esc(w.icon)}</div>
-            <h3>${esc(w.title)}</h3>
+            ${imgPath ? `<img src="${imgPath}" alt="${esc(w.title)}" class="wall-img" />` : `<div class="wall-ico">${esc(w.icon)}</div>`}
+            <h3>${esc(w.icon)} ${esc(w.title)}</h3>
             <p>${esc(w.desc)}</p>
             <div class="wall-meta">
               <span>${count} تجربة معتمدة</span>

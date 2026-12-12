@@ -124,7 +124,9 @@ body {
   display: grid;
   grid-template-columns: 1.45fr 1fr;
   gap: 22px;
-  background: linear-gradient(135deg, var(--navy) 0%, #162c54 55%, #1e1b4b 100%);
+  background:
+    linear-gradient(135deg, rgba(15, 31, 61, 0.84) 0%, rgba(22, 44, 84, 0.78) 55%, rgba(30, 27, 75, 0.84) 100%),
+    url("assets/hero-bg.jpg") center/cover no-repeat;
   color: #fff;
   border-radius: 26px;
   padding: 32px;
@@ -404,6 +406,15 @@ body {
 .wall-card.active {
   border-color: var(--purple);
   background: #faf5ff;
+}
+
+.wall-img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
 }
 
 .wall-ico {
